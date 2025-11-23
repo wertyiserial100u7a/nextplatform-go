@@ -1,0 +1,2 @@
+# nextplatform-go
+Python script
